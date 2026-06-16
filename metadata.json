@@ -1,0 +1,6 @@
+{
+  "name": "BATZEQ",
+  "description": "Cocina Artesanal de Medio Oriente y Mediterránea en Quito",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

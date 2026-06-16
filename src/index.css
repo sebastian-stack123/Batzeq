@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  
+  --color-wine-red: #6E1E2D;
+  --color-dark-orange: #C75B12;
+  --color-warm-yellow: #E7B23A;
+  --color-cream-white: #FDFBF7;
+  --color-soft-black: #1A1A1A;
+}
+
+body {
+  background-color: var(--color-cream-white);
+  color: var(--color-soft-black);
+}
